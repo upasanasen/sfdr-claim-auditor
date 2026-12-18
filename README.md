@@ -6,7 +6,7 @@ A rule-based scanner that ingests what an investor sees about a fund (prospectus
 
 Built for asset-manager compliance teams, distributors and LP due-diligence analysts who need a fast, traceable first pass. Every finding cites the regulatory provision it rests on, quotes the evidence, and states what would close the gap.
 
-> **Live app:** deployed on Streamlit Community Cloud (link in the repository sidebar).
+> **Live app:** https://sfdr-claim-auditor.streamlit.app
 > Switch on *Load the worked sample* to see every rule fire on a synthetic Article 8 fund.
 
 ---
