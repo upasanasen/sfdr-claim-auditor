@@ -1,0 +1,48 @@
+HORIZON GREEN FUTURE EQUITY FUND
+Pre-contractual disclosure for the financial products referred to in Article 8, paragraphs 1, 2 and 2a, of Regulation (EU) 2019/2088 and Article 6, first paragraph, of Regulation (EU) 2020/852
+
+Product name: Horizon Green Future Equity Fund
+Legal entity identifier: 5493001KJTIIGC8Y1R12
+
+Environmental and/or social characteristics
+
+Does this financial product have a sustainable investment objective?
+[ ] Yes  [X] No
+It promotes Environmental/Social (E/S) characteristics and while it does not have as its objective a sustainable investment, it will have a minimum proportion of 20% of sustainable investments with an environmental objective in economic activities that do not qualify as environmentally sustainable under the EU Taxonomy.
+
+What environmental and/or social characteristics are promoted by this financial product?
+The Fund promotes the reduction of carbon emissions and the transition to a low-carbon economy by investing in companies that contribute to climate solutions. The Fund is fossil fuel free and invests only in companies that are building a sustainable future.
+
+What sustainability indicators are used to measure the attainment of each of the environmental or social characteristics promoted by this financial product?
+The weighted average carbon intensity of the portfolio (tCO2e per million EUR revenue) compared to the MSCI World Index. The share of portfolio companies with a science-based target.
+
+What are the objectives of the sustainable investments that the financial product partially intends to make and how does the sustainable investment contribute to such objectives?
+Sustainable investments contribute to climate change mitigation through revenue from renewable energy, energy efficiency and clean transport. Contribution is measured as a minimum of 20% revenue from such activities.
+
+How do the sustainable investments that the financial product partially intends to make, not cause significant harm to any environmental or social sustainable investment objective?
+The Investment Manager screens sustainable investments against severe ESG controversies.
+
+How have the indicators for adverse impacts on sustainability factors been taken into account?
+Not applicable.
+
+Does this financial product consider principal adverse impacts on sustainability factors?
+[ ] Yes  [X] No, the Investment Manager does not consider principal adverse impacts of its investment decisions on sustainability factors at the level of this financial product because the data is not yet of sufficient quality.
+
+What investment strategy does this financial product follow?
+The Fund invests in a concentrated portfolio of global equities selected for their contribution to climate solutions. The Fund applies the Investment Manager's Responsible Investment Policy.
+
+What are the binding elements of the investment strategy used to select the investments to attain each of the environmental or social characteristics promoted by this financial product?
+The Fund will maintain a weighted average carbon intensity at least 30% below the MSCI World Index. The Fund excludes companies involved in controversial weapons and tobacco production.
+
+What is the policy to assess good governance practices of the investee companies?
+See the Investment Manager's Responsible Investment Policy.
+
+What is the asset allocation planned for this financial product?
+#1 Aligned with E/S characteristics: minimum 70% of the Fund's net assets.
+#2 Other: up to 30%, comprising cash, derivatives for hedging and investments for which data is unavailable.
+
+To what minimum extent are sustainable investments with an environmental objective aligned with the EU Taxonomy?
+The Fund does not commit to a minimum share of Taxonomy-aligned investments.
+
+Where can I find more product specific information online?
+www.horizon-am.example/green-future

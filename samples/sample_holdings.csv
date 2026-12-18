@@ -1,0 +1,21 @@
+name,isin,weight,sector,country,esg_aligned,sustainable_investment,taxonomy_aligned_pct,revenue_coal_pct,revenue_oil_pct,revenue_gas_pct,revenue_power_pct,controversial_weapons,tobacco,ungc_violation,ghg_intensity
+Vestas Wind Systems,DK0061539921,8.5,Industrials,Denmark,Y,Y,92,0,0,0,0,N,N,N,18
+Orsted,DK0060094928,7.2,Utilities,Denmark,Y,Y,78,0,0,2,4,N,N,N,95
+Schneider Electric,FR0000121972,6.8,Industrials,France,Y,Y,35,0,0,0,0,N,N,N,22
+SolarEdge Technologies,US83417M1045,4.1,Information Technology,United States,Y,Y,88,0,0,0,0,N,N,N,15
+Enphase Energy,US29355A1079,3.9,Information Technology,United States,Y,Y,90,0,0,0,0,N,N,N,12
+Microsoft,US5949181045,7.5,Information Technology,United States,Y,N,0,0,0,0,0,N,N,N,9
+Alphabet,US02079K3059,6.9,Communication Services,United States,Y,N,0,0,0,0,0,N,N,N,11
+Nvidia,US67066G1040,6.4,Information Technology,United States,Y,N,0,0,0,0,0,N,N,N,7
+ASML,NL0010273215,5.8,Information Technology,Netherlands,Y,N,0,0,0,0,0,N,N,N,6
+Nestle,CH0038863350,4.5,Consumer Staples,Switzerland,Y,N,0,0,0,0,0,N,N,N,30
+Iberdrola,ES0144580Y14,4.0,Utilities,Spain,Y,Y,60,0,0,12,20,N,N,N,110
+Linde,IE000S9YS762,3.7,Materials,Ireland,Y,N,4,0,0,0,0,N,N,N,420
+Shell,GB00BP6MXD84,3.2,Energy,United Kingdom,N,N,0,0,38,31,0,N,N,N,780
+TotalEnergies,FR0000120271,2.9,Energy,France,N,N,0,0,35,29,0,N,N,N,640
+RWE,DE0007037129,2.4,Utilities,Germany,N,N,20,8,0,15,55,N,N,N,890
+Glencore,JE00B4T3BW64,1.8,Materials,Jersey,N,N,0,14,0,0,0,N,N,Y,520
+Airbus,NL0000235190,2.6,Industrials,Netherlands,Y,N,0,0,0,0,0,N,N,N,40
+Philip Morris International,US7181721090,1.5,Consumer Staples,United States,N,N,0,0,0,0,0,N,Y,N,25
+Honeywell,US4385161066,2.8,Industrials,United States,Y,N,0,0,0,0,0,N,N,N,35
+Cash and equivalents,,13.5,Cash,,N,N,0,0,0,0,0,N,N,N,0
